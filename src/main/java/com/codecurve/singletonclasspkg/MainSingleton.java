@@ -1,4 +1,4 @@
-package com.codecurve.singletonclassdemo;
+package com.codecurve.singletonclasspkg;
 
 public class MainSingleton {
 

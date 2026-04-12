@@ -1,0 +1,65 @@
+1. Get all employees.
+2. Display the first name and last name of all employees.
+3. Display all the values of the “First_Name” column using the alias “Employee Name”
+4. Get all “Last_Name” in lowercase.
+5. Get all “Last_Name” in uppercase.
+6. Get unique cityname for all office.
+7. Get the first 4 characters of “FIRST_NAME” column.
+8. Get all values from the “FIRST_NAME” column after removing white space on the right.
+9. Get all values from the “FIRST_NAME” column after removing white space on the left.
+10. Write the syntax to create backup the “employee” table with data and without data.
+11. Write the syntax to create backup the “employee” table with data and without data.
+12.Write a query to get the maximum and minimum order numbers for each customers.
+13.Write a query to get the count of employees working in each city.
+14.Write a query to get the first 3 characters of first name for employees.
+15.Write a query to calculate 71*24+15.
+16.Write a query to get the length of the employee names (first_name, last_name) from employees table.
+17. Write a query to check if the first_name fields of the employees table contains numbers.
+18. Write a query to select first 10 records from a employees.
+19.Write a query to get Total amount spent(round 2 decimal places) for each months in desending order of amount.
+----------------------------------------------------------------------------------------------------
+1. Write a query to get Product name and quantity in stock.
+2. Write a query to get Product list (Product ID and name), not in stock .
+3. Write a  query to get most expensive and least expensive Product list (name and price).
+4. Write a query to get Product list (id, name, unit price) where current products cost less than 20.
+5. Write a query to get Product list (id, name, unit price) where products cost between 35 and 50.
+6. Write query to get Product list (name, unit price) of above average price.
+7. Write a query to get Product list (name, unit price) of 10th most expensive products.
+8. Write a MySQL query to count current and discontinued products.
+9. Write a MySQL query to get Product list (name, units on order , units in stock) of stock is less than the quantity on order.
+------------------------------------------------------------------------------------------------------------
+1.Retrieve the orderNumber, customer IDs and customer names and total amounts for orders that have a total amount greater than $1000.
+
+2. Retrieve the total quantity of each product sold.
+
+3. Retrieve the order details (orderNumber, product name, quantity) for orders with a quantity greater than the average quantity of all orders.
+
+4. Retrieve the orderNumbers and the number of unique products included in each order.
+
+5. Retrieve the total number of products sold for each month in the year 2005. Display the month along with the total number of products.
+
+6. Retrieve the total number of products sold for each month in the year 2003 where the total number of products sold were greater than 2. Display the month along with the total number of products.
+
+--------------
+
+7.Fetching Orders with Customer Information
+
+8.Fetching Order Items for Each Order
+
+9.Fetching Payment Details for Orders
+
+10.Fetching Orders, Customers, and Payment Details-get detailed order information, including customer and payment details
+
+11.write a query to retrieve all the products ordered in a given order along with their quantities
+
+12.Fetching Orders and Associated Product Information (Multiple Products per Order when you want a comprehensive list of orders with their respective products, quantities, and prices
+
+13.Getting the Total Payment for Each Order.
+
+14.Fetching All Orders, Customers, Order Items, and Payments To get a complete report of orders with customer, order item, and payment details
+
+-------------------------------------------------------
+
+
+
+

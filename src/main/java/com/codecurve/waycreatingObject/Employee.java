@@ -2,7 +2,7 @@ package com.codecurve.waycreatingObject;
 
 import java.io.Serializable;
 
-public class Employee implements Serializable,  Cloneable{
+public class Employee implements Serializable,  Cloneable,Comparable<Employee>{
     private String name;
     private String address;
 
@@ -39,6 +39,21 @@ public class Employee implements Serializable,  Cloneable{
         this.address = address;
     }
 
+
+
+    @Override
+    public int hashCode() {
+        return name.hashCode();
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        return obj instanceof Employee && name.equals(((Employee) obj).getName());
+    }
+
+
+
+
     @Override
     public String toString() {
         return "Employee{" +
@@ -57,5 +72,10 @@ public class Employee implements Serializable,  Cloneable{
         } catch (CloneNotSupportedException e) {
             throw new AssertionError();
         }
+    }
+
+    @Override
+    public int compareTo(Employee o) {
+        return name.compareTo(o.name);
     }
 }
